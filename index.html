@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Б. Хонгорын интернэт програмчлалын аялал. HTML, CSS-ээс REST API хүртэлх зургаан шат, кодын жишээ, анхны GitHub push.">
+  <title>Б. Хонгор — Миний интернэт програмчлалын аялал</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23206bff'/%3E%3Cpath d='M12 13L5 20l7 7M28 13l7 7-7 7M23 9l-6 22' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="i-brand" viewBox="0 0 40 32">
+      <path d="M10 8 2 16l8 8M30 8l8 8-8 8M24 3l-8 26" stroke-width="3.8"/>
+    </symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24">
+      <path d="M3 9h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5ZM17 10h1.5a3.5 3.5 0 0 1 0 7H17M6 3v2m4-3v3m4-2v2"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 4v16M5 13l7 7 7-7" stroke-width="2.2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" stroke-width="2.2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="13" height="13" x="8" y="8" rx="2.5"/><path d="M16 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 3v12m12-6c0 5-3 9-9 9"/></symbol>
+    <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M9 15c0-2-4-3-4-7a7 7 0 0 1 14 0c0 4-4 5-4 7"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1m0-15a3.5 3.5 0 0 1 0 6m2 3.5c2.7.8 4 2.2 4 5.5"/></symbol>
+  </svg>
+  <a class="skip" href="#journey">Агуулга руу очих</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Хонгор, нүүр хуудас">
+        <svg class="icon" aria-hidden="true"><use href="#i-brand"/></svg>
+        <span>Хонгор<span class="dot">.</span></span>
+      </a>
+      <nav class="navigation" id="navigation" aria-label="Үндсэн цэс">
+        <a href="#home" aria-current="location">Нүүр</a>
+        <a href="#journey">Миний аялал</a>
+        <a href="#challenge">Сорилт</a>
+        <a href="#next">Дараагийн алхам</a>
+      </nav>
+      <a class="coffee-link" href="#coffee">
+        <svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg>
+        Кофе авч өгөх
+      </a>
+      <button type="button" class="menu" aria-label="Цэс нээх" aria-expanded="false" aria-controls="navigation">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="course">SWE334 <span>·</span> Интернэт програмчлал</p>
+          <h1 id="name">Б. Хонгор<span class="cursor" aria-hidden="true"></span></h1>
+          <p class="summary">Энэ хичээлийн хүрээнд би өмнөх мэдлэгээ бататгаж, олон шинэ зүйл сурч, веб хөгжүүлэх туршлага хуримтлууллаа.</p>
+          <a class="primary journey-link" href="#journey">
+            Аяллыг үзэх
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+        <div class="illustration">
+          <img src="assets/journey.webp" width="1536" height="1024" alt="Дэлгэц дээрээ кодтой зөөврийн компьютер, React, JavaScript-ийн тэмдэг, аяга кофе" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block journey" id="journey" aria-labelledby="journey-title">
+      <div class="heading-row">
+        <h2 id="journey-title">Миний аялал</h2>
+        <label class="switch">
+          <input type="checkbox" id="examples" role="switch" aria-controls="timeline" checked>
+          <span>Код харуулах</span>
+          <span class="track" aria-hidden="true"></span>
+        </label>
+      </div>
+      <ol id="timeline" class="timeline" aria-label="Сурсан зургаан шат"></ol>
+      <template id="stage-template">
+        <li class="stage">
+          <span class="number" aria-hidden="true"></span>
+          <article class="stage-card panel">
+            <div class="lesson">
+              <div class="lesson-heading">
+                <span class="technology" aria-hidden="true"></span>
+                <h3></h3>
+              </div>
+              <p></p>
+            </div>
+            <div class="editor">
+              <div class="editor-bar">
+                <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="filename"></span>
+                <button class="copy" type="button">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                </button>
+              </div>
+              <pre><code></code></pre>
+            </div>
+          </article>
+        </li>
+      </template>
+      <noscript>Аяллын зургаан шат болон кофены хэсгийг ашиглахын тулд JavaScript-ээ идэвхжүүлнэ үү.</noscript>
+    </section>
+
+    <section class="wrap block" id="challenge" aria-labelledby="challenge-title">
+      <h2 id="challenge-title">Хамгийн их гацсан алдаа</h2>
+      <div class="challenge-grid panel">
+        <div class="story">
+          <div class="lesson-heading">
+            <svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg>
+            <h3>Миний анхны <code>git push</code></h3>
+          </div>
+          <p>GitHub руу анх кодоо оруулахдаа хамгийн их гацсан. <code>git push</code> хийх бүрд алдаа гараад, код маань GitHub дээр ерөөсөө харагдахгүй байлаа.</p>
+          <p>Одоо ийм алдаа гарвал дараах дөрвөн алхмаар шалтгааныг нь хайна.</p>
+        </div>
+        <ol class="checks" aria-label="Алдааг шалгах дөрвөн алхам">
+          <li>Терминалын алдааны мөрийг бүтнээр нь уншина.</li>
+          <li><code>git status</code> болон <code>git log -1</code> командаар өөрчлөлт, сүүлийн commit-оо шалгана.</li>
+          <li><code>git remote -v</code> командаар GitHub дээрх төслийн хаяг зөв эсэхийг харна.</li>
+          <li>Салааны нэр болон бичих эрхээ шалгаад, алдаагаа зассаны дараа дахин <code>push</code> хийнэ.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap block" id="next" aria-labelledby="next-title">
+      <h2 id="next-title">Дараагийн алхам</h2>
+      <p class="lead">Сурсан бүхнээ нэгтгээд өөрийн сонирхдог сэдвээр шинэ төсөл хийнэ.</p>
+      <ol class="plans">
+        <li class="panel">
+          <svg class="icon" aria-hidden="true"><use href="#i-idea"/></svg>
+          <h3>Санаагаа сонгох</h3>
+          <p>Өөрөө байнга ашиглахыг хүсдэг вебээ төсөөлж, эхний хувилбарт нь юу хэрэгтэйг жагсаана.</p>
+        </li>
+        <li class="panel">
+          <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
+          <h3>Хэсгүүдээ холбох</h3>
+          <p>React-аар нүүр хэсгээ бүтээж, REST API-аар дамжуулан SQL өгөгдлийн сантай холбоно.</p>
+        </li>
+        <li class="panel">
+          <svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>
+          <h3>Вебээ нийтлэх</h3>
+          <p>Кодоо GitHub дээр хадгалж, вебээ нийтлээд найзууддаа туршуулж, саналыг нь сонсоно.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap block" id="coffee" aria-labelledby="coffee-title">
+      <h2 id="coffee-title">Надад кофе аваад өгөөч</h2>
+      <p class="lead">Миний аялал танд таалагдсан бол кофе сонгоод, урам өгөх хэдэн үг үлдээгээрэй.</p>
+      <div class="coffee-grid">
+        <form id="support-form" class="panel" novalidate>
+          <fieldset>
+            <legend>Кофены тоо</legend>
+            <div class="choices">
+              <label>
+                <input type="radio" name="cups" value="1" checked>
+                <span class="choice"><strong>1 кофе</strong><span>5,000₮</span></span>
+              </label>
+              <label>
+                <input type="radio" name="cups" value="2">
+                <span class="choice"><strong>2 кофе</strong><span>10,000₮</span></span>
+              </label>
+              <label>
+                <input type="radio" name="cups" value="4">
+                <span class="choice"><strong>4 кофе</strong><span>20,000₮</span></span>
+              </label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="donor">Нэр</label>
+            <input id="donor" name="donor" autocomplete="given-name" placeholder="Таны нэр" maxlength="50" required aria-describedby="name-error">
+            <p id="name-error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="message">Мессеж <span>(заавал биш)</span></label>
+            <textarea id="message" name="message" rows="3" maxlength="300" placeholder="Таны захиас…"></textarea>
+          </div>
+          <button type="submit" class="primary">
+            <svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg>
+            Хандивлах <span id="amount">· 5,000₮</span>
+          </button>
+          <p class="note">Энэ бол туршилтын хандив. Таны данснаас мөнгө шилжихгүй.</p>
+          <p role="status" class="thanks" id="thanks"></p>
+        </form>
+        <aside class="board panel" aria-labelledby="board-title">
+          <h3 id="board-title"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg>Дэмжигчдийн самбар</h3>
+          <div class="total">
+            <div><span>Нийт кофе</span><strong id="count">0</strong></div>
+            <div><span>Нийт дүн</span><strong id="sum">0₮</strong></div>
+          </div>
+          <div class="empty" id="empty">
+            <svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg>
+            <p>Эхний кофег та авч өгөөрэй.</p>
+          </div>
+          <ul id="supporters" aria-label="Дэмжигчид"></ul>
+          <p class="note" id="storage">Жагсаалт зөвхөн энэ хөтөч дээр хадгалагдана.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© Б. Хонгор <span class="divider">/</span> SWE334</span>
+      <a href="#home">Дээш буцах <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </footer>
+  <div class="toast" id="copy-note" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
