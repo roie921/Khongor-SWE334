@@ -169,6 +169,18 @@
               </label>
             </div>
           </fieldset>
+          <div class="bank-details">
+            <div class="bank-heading">
+              <strong>Хас Банк</strong>
+              <span>Б. Хонгор</span>
+            </div>
+            <div class="bank-account">
+              <span id="iban" aria-label="IBAN дансны дугаар">MN71 0032 0050 0523 4238</span>
+              <button type="button" id="copy-iban" class="copy" aria-label="Дансны дугаарыг хуулах" title="Дансны дугаарыг хуулах">
+                <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+              </button>
+            </div>
+          </div>
           <div class="field">
             <label for="donor">Нэр</label>
             <input id="donor" name="donor" autocomplete="given-name" placeholder="Таны нэр" maxlength="50" required aria-describedby="name-error">
@@ -182,7 +194,7 @@
             <svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg>
             Хандивлах <span id="amount">· 5,000₮</span>
           </button>
-          <p class="note">Энэ бол туршилтын хандив. Таны данснаас мөнгө шилжихгүй.</p>
+          <p class="note">Шилжүүлгээ банкны апп дээр хийнэ үү. Энэ товч зөвхөн самбарт бүртгэнэ.</p>
           <p role="status" class="thanks" id="thanks"></p>
         </form>
         <aside class="board panel" aria-labelledby="board-title">

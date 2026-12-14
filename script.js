@@ -112,15 +112,15 @@ function highlight(container, code) {
 }
 
 let toastTimeout;
-async function copyExample(button, codeBlock, filename) {
+async function copyText(button, element, successText, value = element.textContent) {
   let ok = false;
   try {
-    await navigator.clipboard.writeText(codeBlock.textContent);
+    await navigator.clipboard.writeText(value);
     ok = true;
   } catch {
     // Файлаар шууд нээсэн үед хөтөч санах ойд хандахыг хориглож болно.
     const range = document.createRange();
-    range.selectNodeContents(codeBlock);
+    range.selectNodeContents(element);
     const selection = window.getSelection();
     selection.removeAllRanges();
     selection.addRange(range);
@@ -128,7 +128,7 @@ async function copyExample(button, codeBlock, filename) {
     if (ok) selection.removeAllRanges();
   }
   const toast = $('#copy-note');
-  toast.textContent = ok ? 'Кодыг хууллаа · ' + filename : 'Кодыг сонголоо. Хуулах командыг ашиглаарай.';
+  toast.textContent = ok ? successText : 'Текстийг сонголоо. Хуулах командыг ашиглаарай.';
   if (ok) {
     button.querySelector('use').setAttribute('href', '#i-check');
     button.classList.add('copied');
@@ -153,7 +153,7 @@ stages.forEach((stage, index) => {
   const copy = item.querySelector('.copy');
   copy.setAttribute('aria-label', stage.title + ' кодыг хуулах');
   copy.title = 'Код хуулах';
-  copy.addEventListener('click', () => copyExample(copy, code, stage.file));
+  copy.addEventListener('click', () => copyText(copy, code, 'Кодыг хууллаа · ' + stage.file));
   timeline.append(item);
 });
 
@@ -214,7 +214,11 @@ window.addEventListener('resize', updateSection);
 window.addEventListener('pageshow', displayExamples);
 displayExamples();
 
-// Кофены туршилтын хандив. Төлбөрийн сервер рүү хүсэлт явуулахгүй.
+// Шилжүүлгийг банкны апп дээр хийнэ. Самбар зөвхөн хөтөч дээр хадгалагдана.
+const iban = $('#iban');
+$('#copy-iban').addEventListener('click', event => {
+  copyText(event.currentTarget, iban, 'Дансны дугаарыг хууллаа.', iban.textContent.replace(/\s/g, ''));
+});
 const storageKey = 'khongor.swe334.supporters.v1';
 const price = 5000;
 const form = $('#support-form');
